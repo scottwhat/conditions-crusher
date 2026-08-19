@@ -1,0 +1,69 @@
+{
+  "_notes": "Seed conditions of consent for the Conditions Crusher PoC. Illustrative text, not drawn from a specific real DA.",
+  "conditions": [
+    {
+      "id": "C001",
+      "short_title": "Full signalised intersection upgrade — 10-lot subdivision",
+      "category": "traffic_intersection_upgrade",
+      "raw_text": "Prior to the issue of an Occupation Certificate, the applicant shall design and construct a signalised intersection upgrade at the intersection of Smith Street and Regional Road to Council and Transport for NSW standards, generally in accordance with Council's adopted intersection concept design.",
+      "source_instrument": "Contributions Plan 2021, Clause 4.3 (Traffic Facilities)",
+      "issuing_authority": "Local Council"
+    },
+    {
+      "id": "C002",
+      "short_title": "Full acoustic report — low-impact home business fitout",
+      "category": "acoustic_assessment",
+      "raw_text": "Prior to the issue of a Construction Certificate, an acoustic report prepared by a suitably qualified acoustic consultant shall be submitted to Council demonstrating compliance with the noise criteria in the NSW Industrial Noise Policy.",
+      "source_instrument": "DCP 2019, Part 6.2 (Amenity)",
+      "issuing_authority": "Local Council"
+    },
+    {
+      "id": "C003",
+      "short_title": "Desktop BAL-29 rating — single dwelling, cleared rear yard",
+      "category": "bushfire_bal_rating",
+      "raw_text": "The dwelling shall be constructed to comply with BAL-29 in accordance with AS 3959-2018, as determined by the desktop bushfire assessment mapping tool referenced in the Statement of Environmental Effects.",
+      "source_instrument": "SEPP (Biodiversity and Conservation) 2021, Chapter 4 (Bushfire)",
+      "issuing_authority": "Local Council / RFS referral"
+    },
+    {
+      "id": "C004",
+      "short_title": "Blanket OSD requirement — low-catchment-contribution infill site",
+      "category": "stormwater_detention",
+      "raw_text": "The development shall provide on-site stormwater detention (OSD) with a minimum storage volume of 18m³ and a permissible site discharge of 12L/s, designed by a suitably qualified engineer in accordance with Council's DCP OSD requirements, prior to the issue of a Construction Certificate.",
+      "source_instrument": "DCP 2019, Part 5.4 (Stormwater Management)",
+      "issuing_authority": "Local Council"
+    },
+    {
+      "id": "C005",
+      "short_title": "1.5m tree exclusion zone conflicting with footing line",
+      "category": "tree_protection_excavation",
+      "raw_text": "No excavation, including for footings or services, is to occur within 1.5m of the trunk of any tree protected under clause 5.9 of the LEP without prior written approval of Council's Tree Management Officer.",
+      "source_instrument": "LEP 2013, Clause 5.9 (Tree Preservation)",
+      "issuing_authority": "Local Council"
+    },
+    {
+      "id": "C006",
+      "short_title": "s7.11 contribution — mixed-use site already delivering laneway works",
+      "category": "development_contributions",
+      "raw_text": "The applicant shall pay a monetary contribution of $612,000 in accordance with Council's Section 7.11 Contributions Plan prior to the issue of a Construction Certificate.",
+      "source_instrument": "Section 7.11 Contributions Plan",
+      "issuing_authority": "Local Council"
+    },
+    {
+      "id": "C007",
+      "short_title": "s7.11 contribution on place-of-worship — challenge pathway question",
+      "category": "development_contributions",
+      "raw_text": "The applicant shall pay a monetary contribution of $598,326 in accordance with Council's adopted Contributions Plan prior to the commencement of works, calculated on the basis of the gross floor area of the place of worship and associated community facilities.",
+      "source_instrument": "Section 7.11 Contributions Plan",
+      "issuing_authority": "Local Council"
+    },
+    {
+      "id": "C008",
+      "short_title": "Full façade retention — heritage item, no seed precedent on point",
+      "category": "heritage_facade_retention",
+      "raw_text": "The existing sandstone façade fronting Main Street shall be retained and conserved in accordance with a Conservation Management Plan to be approved by Council's Heritage Advisor prior to the issue of a Construction Certificate.",
+      "source_instrument": "LEP 2013, Clause 5.10 (Heritage Conservation)",
+      "issuing_authority": "Local Council"
+    }
+  ]
+}

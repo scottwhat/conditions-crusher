@@ -1,0 +1,102 @@
+{
+  "_notes": "Seed precedent library for Conditions Crusher PoC. Mix of real, citable NSWLEC/legal cases (marked verified=true, with source) and generic 'common practice' precedents (verified=false) used to fill categories without a directly on-point published case. Verify all real cases against AustLII/Caselaw NSW before using in any live/production context or client-facing output — this is PoC seed data, not legal advice.",
+
+  "precedents": [
+    {
+      "id": "P001",
+      "condition_category": "tree_protection_excavation",
+      "case_reference": "117 O'Sullivan Pty Ltd v Woollahra Municipal Council [2022] NSWLEC 1348",
+      "verified": true,
+      "source": "NSW Planning Portal / Woollahra Municipal Council DA2020.416.3 exhibition record",
+      "outcome_summary": "Modification application (s4.55) sought and secured removal of a condition restricting excavation within 1.5m of a protected tree, at 117-119 O'Sullivan Road, Bellevue Hill.",
+      "mechanism": "s4.55 modification application, LEC orders",
+      "response_type": "modification_application",
+      "cost_time_saved_estimate": "Avoided redesign of substructure/footings to maintain 1.5m exclusion zone",
+      "applicable_condition_text_example": "No excavation is to occur within 1.5m of the trunk of any tree protected under [LEP/DCP clause] without prior council approval."
+    },
+    {
+      "id": "P002",
+      "condition_category": "development_contributions",
+      "case_reference": "Beaini Projects Pty Ltd v Cumberland Council [2019] NSWLEC 1547",
+      "verified": true,
+      "source": "Lindsay Taylor Lawyers case note, citing s7.13(3) EP&A Act 1979",
+      "outcome_summary": "Court amended a s7.11 contributions condition on a 12-storey mixed-use development, reducing the monetary contribution to account for a material public benefit already delivered via a separate works condition (a laneway construction) that the council's contributions plan had failed to credit.",
+      "mechanism": "s7.13(3) EP&A Act — Court power to amend unreasonable s7.11 conditions arising from misapplication of a contributions plan",
+      "response_type": "modification_application",
+      "cost_time_saved_estimate": "Contribution reduced to reflect value of works already required elsewhere in the same consent — avoids double-counting of public benefit",
+      "applicable_condition_text_example": "The applicant shall pay a monetary contribution of $X in accordance with Council's [Contributions Plan] prior to the issue of a Construction Certificate."
+    },
+    {
+      "id": "P003",
+      "condition_category": "development_contributions",
+      "case_reference": "Anglican Church Property Trust Diocese of Sydney v Camden Council [2021] NSWLEC 118",
+      "verified": true,
+      "source": "Lexology — Year in Review, NSW planning and environment law 2021",
+      "outcome_summary": "Applicant challenged a $598,326 development contribution condition on a place-of-worship development in Class 4 (judicial review). Appeal was dismissed — the condition was found not invalid, and the Court held it had no power to order a refund even if it had been. Included here as a negative precedent: illustrates that Class 4 judicial review is the wrong vehicle to challenge contribution amount on merits grounds — Class 1 merits appeal (as in P002) is the correct pathway.",
+      "mechanism": "Class 4 judicial review (unsuccessful) — contrast case",
+      "response_type": "strategic_note",
+      "cost_time_saved_estimate": "N/A — cautionary precedent on choosing the correct appeal pathway (merits vs validity)",
+      "applicable_condition_text_example": "Payment of development contributions under s7.11 prior to construction certificate issue."
+    },
+    {
+      "id": "P004",
+      "condition_category": "traffic_intersection_upgrade",
+      "case_reference": "Generic / common practice — no single on-point published case in seed set",
+      "verified": false,
+      "source": "Industry practice pattern — traffic engineering contribution-in-lieu mechanisms under s7.11/s7.12 plans",
+      "outcome_summary": "Where a subdivision or small-scale development generates negligible peak-hour trip increases relative to full intersection upgrade triggers in a council's traffic/contributions plan, proponents commonly negotiate a monetary contribution-in-lieu or a staged/triggered upgrade (tied to cumulative development thresholds) rather than upfront full construction.",
+      "mechanism": "s4.55 modification or condition negotiation pre-determination, supported by a traffic impact assessment showing trip generation below the threshold that justifies the full works",
+      "response_type": "minor_works_alternative",
+      "cost_time_saved_estimate": "Full signalised intersection upgrade can run $500k-$2M+; contribution-in-lieu is typically a fraction, calculated pro-rata to trip generation share",
+      "applicable_condition_text_example": "Prior to the issue of an Occupation Certificate, the applicant shall design and construct a signalised intersection upgrade at [location] to Council/TfNSW standards."
+    },
+    {
+      "id": "P005",
+      "condition_category": "acoustic_assessment",
+      "case_reference": "Generic / common practice — no single on-point published case in seed set",
+      "verified": false,
+      "source": "Industry practice pattern — low-impact land use acoustic compliance",
+      "outcome_summary": "For low-impact land uses (e.g. home business, small-scale commercial fitout) councils sometimes impose a full acoustic engineering report by default. Where the use has negligible noise-generating equipment or operating hours are limited, a self-assessed compliance statement or a condition-of-operation limiting hours/plant can substitute for a full report, subject to council discretion.",
+      "mechanism": "Condition negotiation at assessment stage or s4.55 modification, supported by a statement from a suitably qualified acoustic consultant on why full assessment is disproportionate",
+      "response_type": "assurance_letter",
+      "cost_time_saved_estimate": "Full acoustic engineering report: typically $3,000-$8,000+ and 2-4 weeks; compliance statement/operating condition avoids most of this",
+      "applicable_condition_text_example": "Prior to the issue of a Construction Certificate, an acoustic report prepared by a suitably qualified acoustic consultant shall be submitted demonstrating compliance with [noise criteria]."
+    },
+    {
+      "id": "P006",
+      "condition_category": "bushfire_bal_rating",
+      "case_reference": "Generic / common practice — no single on-point published case in seed set",
+      "verified": false,
+      "source": "NSW RFS 'Planning for Bushfire Protection 2019' methodology; NSW RFS BAL Rating Fact Sheet (Nov 2021)",
+      "outcome_summary": "Where a default/desktop BAL rating (e.g. from a mapping tool) is conservative relative to actual site conditions, a site-specific bushfire attack assessment by an accredited BAL assessor — accounting for actual vegetation type, slope, and effective separation distance — frequently reduces the rating (e.g. BAL-29 to BAL-19), reducing the construction standard required under AS 3959.",
+      "mechanism": "Site-specific BAL assessment submitted to support a construction certificate or as part of an s4.55 modification to vary the construction condition",
+      "response_type": "minor_works_alternative",
+      "cost_time_saved_estimate": "Reducing one BAL band can remove requirements for costly elements (ember guards, upgraded glazing, non-combustible cladding) — potentially tens of thousands of dollars depending on building scale",
+      "applicable_condition_text_example": "The development shall be constructed to comply with BAL-29 (or as applicable) in accordance with AS 3959-2018."
+    },
+    {
+      "id": "P007",
+      "condition_category": "stormwater_detention",
+      "case_reference": "Generic / common practice — no single on-point published case in seed set",
+      "verified": false,
+      "source": "Industry practice pattern — on-site detention (OSD) waiver/reduction for low-catchment-contribution sites",
+      "outcome_summary": "Blanket OSD requirements applied uniformly across a catchment can be disproportionate for sites with minimal impervious area increase or favourable existing drainage. A hydraulic engineer's assessment demonstrating negligible discharge impact can support a reduced or waived OSD requirement, sometimes substituted with a simpler measure (e.g. rainwater reuse tank sized for detention credit).",
+      "mechanism": "Condition negotiation pre-determination or s4.55 modification, supported by hydraulic/civil engineer certification",
+      "response_type": "assurance_letter",
+      "cost_time_saved_estimate": "Full OSD tank system: often $15,000-$40,000+ depending on site; reduced/alternative solution can cut this substantially",
+      "applicable_condition_text_example": "The development shall provide on-site stormwater detention in accordance with Council's [DCP OSD requirements], designed by a suitably qualified engineer."
+    },
+    {
+      "id": "P008",
+      "condition_category": "condition_validity_severability",
+      "case_reference": "Transport for NSW v Parramatta City Council [2020] NSWCA 139",
+      "verified": true,
+      "source": "Whiteacre — Validity of Conditions of Development Consent in NSW",
+      "outcome_summary": "NSW Court of Appeal confirmed that where an invalid condition is integral to the grant of consent, it cannot simply be severed from the consent — the wider consent may itself be undermined. Included as a strategic-framing precedent: shows when a condition is challengeable on validity (Class 4) vs merits (Class 1), and the risk of Class 4 challenges to conditions treated as fundamental to the consent.",
+      "mechanism": "Class 4 judicial review — precedent on severability doctrine",
+      "response_type": "strategic_note",
+      "cost_time_saved_estimate": "N/A — informs pathway selection (avoid Class 4 challenge to conditions integral to the consent; prefer Class 1 merits appeal or s4.55 modification)",
+      "applicable_condition_text_example": "N/A — applies to strategy for challenging any condition framed as fundamental to the grant of consent."
+    }
+  ]
+}
